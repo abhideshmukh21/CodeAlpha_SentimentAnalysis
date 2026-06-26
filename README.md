@@ -32,5 +32,5 @@ Positive Sentiment 😊
 - Simple and easy-to-use command-line application
 
 ## Author
-Sejal Misal
+Abhishek Deshmukh
 CodeAlpha Data Analytics Internship
